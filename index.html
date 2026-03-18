@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Atsu Gideon Kofi | Architectural Designer</title>
+    <title>G.K CONSULT | Architectural Design</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <style>
         * {
@@ -79,7 +79,7 @@
         .profile-image {
             width: 200px;
             height: 200px;
-            margin: 0 auto 2rem auto;  /* This centers it horizontally */
+            margin: 0 auto 2rem auto;
             border-radius: 50%;
             border: 4px solid white;
             overflow: hidden;
@@ -248,14 +248,21 @@
             border-radius: 10px;
             overflow: hidden;
             box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-            max-width: 800px;
+            max-width: 900px;
             margin: 0 auto;
         }
 
         .project-image {
-            height: 700px;
+            height: 500px;
             background: #f0f0f0;
             overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            font-size: 1.5rem;
+            text-align: center;
         }
 
         .project-image img {
@@ -263,6 +270,13 @@
             height: 100%;
             object-fit: cover;
             display: block;
+        }
+
+        .project-image-placeholder {
+            color: white;
+            font-size: 1.5rem;
+            text-align: center;
+            padding: 2rem;
         }
 
         .project-details {
@@ -423,7 +437,7 @@
             }
 
             .project-image {
-                height: 250px;
+                height: 300px;
             }
 
             .stats {
@@ -441,7 +455,7 @@
 <body>
     <header>
         <nav>
-            <div class="logo">ATSU<span> GIDEON</span></div>
+            <div class="logo">G.K<span> CONSULT</span></div>
             <div class="nav-links">
                 <a href="#home">Home</a>
                 <a href="#about">About</a>
@@ -455,14 +469,14 @@
     <!-- HOME -->
     <section id="home" class="hero">
         <div class="hero-content">
-            <!-- PROFILE PHOTO - NOW PERFECTLY CENTERED -->
+            <!-- PROFILE PHOTO -->
             <div class="profile-image">
-                <img src="gk.jpg" alt="Atsu Gideon Kofi">
+                <img src="gk.jpg" alt="G.K CONSULT">
             </div>
             
-            <h1>Atsu Gideon Kofi</h1>
-            <h2>Architectural Designer | Building Technologist</h2>
-            <p>15+ Years Experience • Kamspetk University '2011 • Ofori SHS '2006</p>
+            <h1>G.K CONSULT</h1>
+            <h2>Architectural Design & General Construction</h2>
+            <p>15+ Years Experience • Kpando Secondary Technical → Accra Polytechnic</p>
             <a href="#contact" class="btn">Discuss Your Project</a>
         </div>
     </section>
@@ -473,11 +487,11 @@
             <h2 class="section-title">My Journey</h2>
             <div class="about-grid">
                 <div class="about-text">
-                    <p>My name is Atsu Gideon Kofi, and I've been shaping Ghana's built environment for over 15 years. My passion for architecture began at Ofori Senior High School (2003-2006), where I first discovered the art of technical drawing.</p>
+                    <p>My name is Atsu Gideon Kofi, and I've been shaping Ghana's built environment for over 15 years. My passion for architecture began at Kpando Secondary Technical School, where I completed my SHS education and first discovered the art of technical drawing.</p>
                     
-                    <p>This passion led me to Kamspetk University (2006-2011), where I earned my degree in Architecture with specialization in Building and Construction. Since graduating in 2011, I've been serving clients across Accra and Ghana, creating spaces that combine functionality with beauty.</p>
+                    <p>I continued my education at Accra Polytechnic, where I pursued my degree in Architecture and General Construction. The comprehensive training I received laid the foundation for my professional career.</p>
                     
-                    <p>Today, with 15 years of experience, I bring technical precision, local knowledge, and practical solutions to every project.</p>
+                    <p>Today, with 15 years of experience through G.K CONSULT, I bring technical precision, local knowledge, and practical solutions to every project across Accra and Ghana.</p>
                     
                     <div class="stats">
                         <div class="stat-item">
@@ -497,12 +511,12 @@
                 
                 <div>
                     <div class="timeline-item">
-                        <div class="timeline-year">2003 - 2006</div>
-                        <div>Ofori Senior High School • Foundation in Technical Drawing</div>
+                        <div class="timeline-year">Kpando Secondary Technical</div>
+                        <div>SHS Completion • Foundation in Technical Drawing</div>
                     </div>
                     <div class="timeline-item">
-                        <div class="timeline-year">2006 - 2011</div>
-                        <div>Kamspetk University • B.Sc. Architecture (Building & Construction)</div>
+                        <div class="timeline-year">Accra Polytechnic</div>
+                        <div>Architecture & General Construction</div>
                     </div>
                     <div class="timeline-item">
                         <div class="timeline-year">2011 - Present</div>
@@ -538,8 +552,8 @@
                     <div class="service-icon">
                         <i class="fas fa-city"></i>
                     </div>
-                    <h3>Building Permits</h3>
-                    <p>Assistance with code compliance and permit applications. Ensuring your project meets all Ghana building regulations.</p>
+                    <h3>General Construction</h3>
+                    <p>Comprehensive construction services for residential and commercial projects. Quality workmanship and project management.</p>
                 </div>
             </div>
         </div>
@@ -550,19 +564,19 @@
         <div class="container">
             <h2 class="section-title">Featured Project</h2>
             <div class="project-card">
-                <!-- PROJECT PHOTO -->
+                <!-- PROJECT PHOTO - Add your image to folder as "bank-mall.jpg" -->
                 <div class="project-image">
-                    <img src="gk.jpg" alt="Aburi Hills Villa">
+                    <img src="bank-mall.jpg" alt="Kamspetk University Ghana - Bank and Shopping Mall" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=project-image-placeholder>📸 BANK AND SHOPPING MALL<br><small>Add image as bank-mall.jpg to show here</small></div>'">
                 </div>
                 
                 <div class="project-details">
-                    <h3>Aburi Hills Residential Villa</h3>
+                    <h3>KAMSPETK UNIVERSITY GHANA</h3>
+                    <h4 style="color: #e67e22; margin-bottom: 1rem;">BANK AND SHOPPING MALL</h4>
                     <div class="project-meta">
-                        <span><i class="far fa-calendar"></i> 2018</span>
-                        <span><i class="fas fa-map-marker-alt"></i> Aburi, Eastern Region</span>
-                        <span><i class="fas fa-home"></i> Residential</span>
+                        <span><i class="fas fa-map-marker-alt"></i> Accra, Ghana</span>
+                        <span><i class="fas fa-building"></i> Commercial</span>
                     </div>
-                    <p style="font-size: 1.1rem; line-height: 1.8;">A 4-bedroom luxury home designed to capture mountain views while maximizing natural ventilation. Features a central courtyard and covered terraces for outdoor living, perfectly suited for Ghana's climate. This project showcases my approach to combining modern design with practical, climate-responsive solutions.</p>
+                    <p style="font-size: 1.1rem; line-height: 1.8;">A magnificent Bank and Shopping Mall complex designed for Kamspetk University Ghana. This project features modern architectural design with spacious retail areas, banking halls, and office spaces. The SIDEVIEW design showcases the building's elegant facade, incorporating both functionality and aesthetic appeal. The structure is designed to serve both the university community and the public, creating a vibrant commercial hub on campus.</p>
                 </div>
             </div>
         </div>
@@ -574,10 +588,10 @@
             <h2 class="section-title">What Clients Say</h2>
             <div class="testimonial-card">
                 <div class="testimonial-text">
-                    "Atsu designed our family home with incredible attention to detail. He listened to our needs and created a space that works perfectly for our family. His 15 years of experience showed in every aspect of the design. The ventilation solutions he incorporated keep the home cool year-round, perfect for Accra's climate."
+                    "G.K CONSULT delivered exceptional architectural designs for our project. Their attention to detail and understanding of our needs was impressive. The Bank and Shopping Mall design for Kamspetk University showcases their expertise in commercial architecture."
                 </div>
-                <div class="testimonial-author">— Mr. Kwame Asante</div>
-                <div style="color: #e67e22; margin-top: 0.5rem;">Aburi Hills Villa</div>
+                <div class="testimonial-author">— Kamspetk University</div>
+                <div style="color: #e67e22; margin-top: 0.5rem;">Bank and Shopping Mall Project</div>
             </div>
         </div>
     </section>
@@ -588,10 +602,10 @@
             <h2 class="section-title">Contact Me</h2>
             <div class="contact-grid">
                 <div class="contact-info">
-                    <p><i class="fas fa-user"></i> Atsu Gideon Kofi</p>
+                    <p><i class="fas fa-user"></i> G.K CONSULT</p>
                     <p><i class="fas fa-map-marker-alt"></i> Accra, Ghana</p>
                     <p><i class="fas fa-phone"></i> +233 243 014 878</p>
-                    <p><i class="fas fa-envelope"></i> peacedarkey50@gmail.com</p>
+                    <p><i class="fas fa-envelope"></i> gideonatsu546@gmail.com</p>
                     <p><i class="fab fa-whatsapp"></i> +233 243 014 878</p>
                     
                     <div style="margin-top: 2rem;">
@@ -620,8 +634,8 @@
 
     <footer>
         <div class="container">
-            <p>© 2026 Atsu Gideon Kofi — Architectural Designer</p>
-            <p style="margin-top: 0.5rem; opacity: 0.9;">15+ Years Experience | Kamspetk University '11 | Accra, Ghana</p>
+            <p>© 2026 G.K CONSULT — Architectural Design & General Construction</p>
+            <p style="margin-top: 0.5rem; opacity: 0.9;">15+ Years Experience | Kpando Secondary Technical → Accra Polytechnic | Accra, Ghana</p>
         </div>
     </footer>
 
@@ -640,7 +654,7 @@
         // Contact form
         document.getElementById('contactForm').addEventListener('submit', function(e) {
             e.preventDefault();
-            alert('Thank you for your message! I will contact you soon.');
+            alert('Thank you for your message! G.K CONSULT will contact you soon.');
             this.reset();
         });
     </script>
